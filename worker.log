@@ -1,0 +1,47 @@
+  2025-10-25 21:27:44 App\Mail\sendMailOtp ........................... RUNNING
+  2025-10-25 21:27:44 App\Mail\sendMailOtp  2025-10-25 21:27:44 App\Mail\sendMailOtp ........................... ........................... RUNNING
+ RUNNING
+  2025-10-25 21:27:46 App\Mail\sendMailOtp .......................... 2dt DONE
+  2025-10-25 21:27:47 App\Mail\sendMailOtp .......................... 3dt DONE
+  2025-10-25 21:27:47 App\Mail\sendMailOtp .......................... 3dt DONE
+  2025-10-25 21:29:44 App\Mail\sendMailOtp ........................... RUNNING
+  2025-10-25 21:29:46 App\Mail\sendMailOtp .......................... 2dt DONE
+  2025-10-25 21:44:12 App\Mail\sendMailOtp ........................... RUNNING
+  2025-10-25 21:44:15 App\Mail\sendMailOtp .......................... 3dt DONE
+  2025-10-25 21:45:20 App\Mail\sendMailOtp ........................... RUNNING
+  2025-10-25 21:45:23 App\Mail\sendMailOtp .......................... 3dt DONE
+  2025-10-26 16:05:58 App\Mail\sendMailOtp ........................... RUNNING
+  2025-10-26 16:05:58 App\Mail\sendMailOtp ...................... 23.78ms FAIL
+  2025-10-26 16:05:58 App\Mail\sendMailOtp ........................... RUNNING
+  2025-10-26 16:05:58 App\Mail\sendMailOtp ...................... 16.10ms FAIL
+  2025-10-26 16:05:58 App\Mail\sendMailOtp ........................... RUNNING
+  2025-10-26 16:05:58 App\Mail\sendMailOtp ...................... 18.97ms FAIL
+  2025-10-26 16:08:15 App\Mail\sendMailOtp ........................... RUNNING
+  2025-10-26 16:08:19 App\Mail\sendMailOtp .......................... 3dt DONE
+  2025-10-26 16:31:47 App\Mail\sendMailOtp ........................... RUNNING
+  2025-10-26 16:31:49 App\Mail\sendMailOtp .......................... 2dt DONE
+  2025-10-26 19:34:59 App\Mail\sendMailOtp ........................... RUNNING
+  2025-10-26 19:35:02 App\Mail\sendMailOtp .......................... 3dt DONE
+  2025-10-26 22:40:51 App\Mail\sendMailOtp ........................... RUNNING
+  2025-10-26 22:40:54 App\Mail\sendMailOtp .......................... 2dt DONE
+  2025-10-26 22:52:42 App\Mail\sendMailOtp ........................... RUNNING
+  2025-10-26 22:54:13 App\Mail\sendMailOtp ........................... RUNNING
+  2025-10-26 22:54:15 App\Mail\sendMailOtp .......................... 2dt DONE
+  2025-10-27 00:03:39 App\Mail\sendMailOtp ........................... RUNNING
+  2025-10-27 00:03:42 App\Mail\sendMailOtp .......................... 2dt DONE
+  2025-10-29 05:39:28 App\Mail\sendMailOtp ........................... RUNNING
+  2025-10-29 05:39:31 App\Mail\sendMailOtp .......................... 2dt DONE
+  2025-10-30 05:55:03 App\Mail\sendMailOtp ........................... RUNNING
+  2025-10-30 05:55:07 App\Mail\sendMailOtp .......................... 4dt DONE
+  2025-10-30 07:24:29 App\Mail\sendMailOtp ........................... RUNNING
+  2025-10-30 07:24:33 App\Mail\sendMailOtp .......................... 3dt DONE
+  2025-10-30 19:37:26 App\Mail\sendMailOtp ........................... RUNNING
+  2025-10-30 19:37:30 App\Mail\sendMailOtp .......................... 3dt DONE
+  2025-10-31 05:47:09 App\Mail\sendMailOtp ........................... RUNNING
+  2025-10-31 05:47:12 App\Mail\sendMailOtp .......................... 2dt DONE
+  2025-10-31 07:08:50 App\Mail\sendMailOtp ........................... RUNNING
+  2025-10-31 07:08:53 App\Mail\sendMailOtp .......................... 3dt DONE
+  2025-10-31 19:44:12 App\Mail\sendMailOtp ........................... RUNNING
+  2025-10-31 19:44:41 App\Mail\sendMailOtp ......................... 28dt FAIL
+  2025-10-31 19:44:42 App\Mail\sendMailOtp ........................... RUNNING
+  2025-10-31 19:45:01 App\Mail\sendMailOtp ......................... 19dt DONE
